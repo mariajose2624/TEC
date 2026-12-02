@@ -1,0 +1,89 @@
+/* PALETA DE COLORES EXACTA DEL SITIO */
+:root {
+  --gob-guinda: #691C32;  /* Guinda oficial de la franja superior */
+  --tec-azul: #0B2341;    /* Azul oscuro institucional */
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* 1. FRANJA GUINDA */
+.header-gobierno {
+  background-color: var(--gob-guinda) !important;
+}
+
+.logo-gob {
+  height: 28px;
+  width: auto;
+}
+
+/* 2. ENCABEZADO Y LOGOS */
+.logo-educacion {
+  height: 42px;
+  width: auto;
+}
+
+.logo-tecnm-header {
+  height: 42px;
+  width: auto;
+}
+
+.input-buscar {
+  max-width: 170px;
+}
+
+.menu-secundario a {
+  color: #4a4a4a;
+  text-decoration: none;
+}
+
+.menu-secundario a:hover {
+  color: var(--tec-azul);
+}
+
+/* 3. NAV AZUL */
+.bg-tec-azul {
+  background-color: var(--tec-azul) !important;
+}
+
+.navbar-nav .nav-link {
+  color: #ffffff !important;
+  padding-left: 6px !important;
+  padding-right: 6px !important;
+}
+
+.navbar-nav .nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  border-radius: 2px;
+}
+
+/* 4. BANNER CON CORTE DIAGONAL EN PANTALLAS GRANDES */
+.banner-corte {
+  min-height: 380px;
+  background-color: var(--tec-azul);
+}
+
+.logo-banner {
+  max-height: 90px;
+  width: auto;
+}
+
+.banner-lado-izq {
+  min-height: 380px;
+  z-index: 2;
+}
+
+.banner-lado-der {
+  min-height: 380px;
+}
+
+/* Efecto diagonal tipo el sitio oficial */
+@media (min-width: 992px) {
+  .banner-lado-izq {
+    clip-path: polygon(0 0, 100% 0, 88% 100%, 0% 100%);
+    margin-right: -5%;
+  }
+}

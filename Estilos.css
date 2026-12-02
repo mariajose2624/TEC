@@ -1,0 +1,99 @@
+/* ===================================================
+   ESTRUCTURA GENERAL (FLEXBOX PARA GARANTIZAR VISIBILIDAD DEL FOOTER)
+   =================================================== */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+footer {
+  flex-shrink: 0;
+  width: 100%;
+}
+
+/* ===================================================
+   VARIABLES DE COLORES INSTITUCIONALES (TecNM)
+   =================================================== */
+:root {
+  --azul-tec: #1B396A;    /* Azul marino principal */
+  --guinda-tec: #9D2449;  /* Guinda institucional */
+  --dorado-tec: #B38E5D;  /* Dorado de acento */
+}
+
+/* Clases de utilidad con !important */
+.bg-tec-azul {
+  background-color: var(--azul-tec) !important;
+}
+
+.text-tec-azul {
+  color: var(--azul-tec) !important;
+}
+
+.text-tec-guinda {
+  color: var(--guinda-tec) !important;
+}
+
+.text-tec-dorado {
+  color: var(--dorado-tec) !important;
+}
+
+/* Botón estilizado con azul del Tec */
+.btn-tec-azul {
+  background-color: var(--azul-tec) !important;
+  color: #ffffff !important;
+  border: none !important;
+}
+
+.btn-tec-azul:hover {
+  background-color: #122546 !important;
+  color: #ffffff !important;
+}
+
+/* ===================================================
+   BARRA DE NAVEGACIÓN
+   =================================================== */
+.navbar-nav .nav-link {
+  padding: 8px 14px !important;
+  transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  background-color: rgba(255, 255, 255, 0.18) !important;
+  border-radius: 4px;
+}
+
+/* ===================================================
+   CARRUSEL Y TARJETAS
+   =================================================== */
+.img-banner {
+  height: 450px !important;
+  object-fit: cover !important;
+  object-position: center;
+}
+
+.img-noticia {
+  height: 200px !important;
+  object-fit: cover !important;
+  border-radius: 4px 4px 0 0;
+}
+
+.tarjeta-noticia {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tarjeta-noticia:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15) !important;
+}

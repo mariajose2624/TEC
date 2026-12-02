@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instituto Tecnológico de Tuxtepec - TecNM</title>
+
+  <!-- 1. Bootstrap 5 CSS (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- 2. Tu hoja de estilos personalizada -->
+  <link rel="stylesheet" href="css/estilos.css">
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    .img-noticia {
+      height: 190px;
+      object-fit: cover;
+    }
+    .tarjeta-carrera {
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .tarjeta-carrera:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12) !important;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ENCABEZADO SUPERIOR / LOGOS INSTITUCIONALES -->
+  <header class="bg-white py-3 border-bottom shadow-sm">
+    <div class="container d-flex justify-content-between align-items-center flex-wrap">
+      <div class="d-flex align-items-center">
+        <img src="img/logo-educacion.png" alt="Gobierno de México" class="logo-header me-3" style="max-height: 55px;">
+      </div>
+      <div class="text-center d-none d-md-block">
+        <h4 class="m-0 fw-bold text-tec-azul">Instituto Tecnológico de Tuxtepec</h4>
+        <h6 class="m-0 text-secondary">Tecnológico Nacional de México</h6>
+      </div>
+      <div class="d-flex align-items-center">
+        <img src="img/logo-tec.png" alt="TecNM Logo" class="logo-header" style="max-height: 65px;">
+      </div>
+    </div>
+  </header>
+
+  <!-- BARRA DE NAVEGACIÓN (AZUL MARINO INSTITUCIONAL) -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-tec-azul sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-md-none fw-bold" href="#">IT Tuxtepec</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuTec">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-center" id="menuTec">
+        <ul class="navbar-nav gap-2 text-uppercase fw-semibold" style="font-size: 0.9rem;">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#oferta-academica">Conócenos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#oferta-academica">Oferta Académica</a></li>
+          <li class="nav-item"><a class="nav-link" href="#noticias">Estudiantes</a></li>
+          <li class="nav-item"><a class="nav-link" href="#noticias">Avisos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CARRUSEL / BANNER PRINCIPAL DE IMÁGENES -->
+  <div id="carruselPortal" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carruselPortal" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#carruselPortal" data-bs-slide-to="1"></button>
+    </div>
+
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="img/banner1.jpg" class="d-block w-100 img-banner" alt="Campus TecNM Tuxtepec">
+        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-60 rounded p-3">
+          <h3>Bienvenido al TecNM Campus Tuxtepec</h3>
+          <p>Excelencia en Educación Superior Tecnológica.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="img/banner2.jpg" class="d-block w-100 img-banner" alt="Instalaciones TecNM">
+        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-60 rounded p-3">
+          <h3>Innovación y Tecnología</h3>
+          <p>Formando a los mejores profesionales del país.</p>
+        </div>
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carruselPortal" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carruselPortal" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+
+  <!-- SECCIÓN PRINCIPAL: NOTICIAS Y TARJETAS -->
+  <main id="noticias" class="container my-5">
+    <div class="border-bottom pb-2 mb-4">
+      <h3 class="fw-bold text-tec-azul m-0">Noticias y Avisos Recientes</h3>
+    </div>
+
+    <div class="row g-4">
+      <!-- Tarjeta 1: Convocatoria -->
+      <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm tarjeta-noticia">
+          <!-- Cambia el src por "img/noticia1.jpg" cuando uses tu imagen local -->
+          <img
+            src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80"
+            class="card-img-top img-noticia"
+            alt="Convocatoria"
+          >
+          <div class="card-body">
+            <h5 class="card-title fw-bold text-tec-azul">Convocatoria de Nuevo Ingreso</h5>
+            <p class="card-text text-secondary">Consulta el procedimiento y los requisitos para tramitar tu ficha de admisión.</p>
+          </div>
+          <div class="card-footer bg-white border-0 text-end">
+            <a href="#oferta-academica" class="text-tec-guinda fw-bold text-decoration-none">Leer más →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tarjeta 2: Calendario -->
+      <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm tarjeta-noticia">
+          <!-- Cambia el src por "img/noticia2.jpg" cuando uses tu imagen local -->
+          <img
+            src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=800&q=80"
+            class="card-img-top img-noticia"
+            alt="Calendario"
+          >
+          <div class="card-body">
+            <h5 class="card-title fw-bold text-tec-azul">Calendario Escolar Oficial</h5>
+            <p class="card-text text-secondary">Consulta las fechas clave de inicio de clases, evaluaciones y días no laborables.</p>
+          </div>
+          <div class="card-footer bg-white border-0 text-end">
+            <a href="#" class="text-tec-guinda fw-bold text-decoration-none">Descargar PDF →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tarjeta 3: Trámites -->
+      <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm tarjeta-noticia">
+          <div class="card-body d-flex flex-column justify-content-center bg-light rounded">
+            <h5 class="card-title fw-bold text-tec-azul">Trámites e Inscripciones</h5>
+            <p class="card-text text-secondary">Aviso para la comunidad sobre reinscripciones y recepción de documentos.</p>
+            <a href="#" class="btn btn-tec-azul mt-3 align-self-start">Acceder al Portal</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- SECCIÓN: OFERTA ACADÉMICA / OFERTA EDUCATIVA -->
+  <section id="oferta-academica" class="bg-light py-5 border-top">
+    <div class="container">
+      <div class="border-bottom pb-2 mb-4 d-flex flex-wrap justify-content-between align-items-center gap-2">
+        <div>
+          <h3 class="fw-bold text-tec-azul m-0">Oferta Académica</h3>
+          <small class="text-secondary">Programas educativos de nivel Licenciatura e Ingeniería</small>
+        </div>
+        <div style="min-width: 260px;">
+          <input type="text" id="filtroCarrera" class="form-control form-control-sm" placeholder="Buscar carrera...">
+        </div>
+      </div>
+
+      <div class="row g-4" id="contenedorCarreras">
+        <!-- 1. Sistemas -->
+        <div class="col-md-6 col-lg-4 item-carrera">
+          <div class="card h-100 border-0 shadow-sm tarjeta-carrera">
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-tec-azul align-self-start mb-2">Ingeniería</span>
+              <h5 class="card-title fw-bold text-tec-azul">Ingeniería en Sistemas Computacionales</h5>
+              <p class="card-text text-secondary small flex-grow-1">
+                Diseño, desarrollo e implementación de sistemas de software, redes de computadoras, bases de datos y seguridad informática.
+              </p>
+              <button type="button" class="btn btn-tec-azul btn-sm mt-2 align-self-start"
+                data-bs-toggle="modal" data-bs-target="#modalCarrera"
+                data-nombre="Ingeniería en Sistemas Computacionales"
+                data-clave="ISIC-2010-224"
+                data-duracion="9 Semestres"
+                data-perfil="Formar profesionistas capaces de diseñar, desarrollar y administrar sistemas computacionales con estándares internacionales de calidad.">
+                Ver Plan y Perfil
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Informática -->
+        <div class="col-md-6 col-lg-4 item-carrera">
+          <div class="card h-100 border-0 shadow-sm tarjeta-carrera">
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-tec-azul align-self-start mb-2">Ingeniería</span>
+              <h5 class="card-title fw-bold text-tec-azul">Ingeniería Informática</h5>
+              <p class="card-text text-secondary small flex-grow-1">
+                Gestión de proyectos de tecnologías de la información, sistemas organizacionales y auditoría informática.
+              </p>
+              <button type="button" class="btn btn-tec-azul btn-sm mt-2 align-self-start"
+                data-bs-toggle="modal" data-bs-target="#modalCarrera"
+                data-nombre="Ingeniería Informática"
+                data-clave="IINF-2010-220"
+                data-duracion="9 Semestres"
+                data-perfil="Integrar soluciones de tecnologías de información para optimizar procesos administrativos y operativos en las organizaciones.">
+                Ver Plan y Perfil
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Industrial -->
+        <div class="col-md-6 col-lg-4 item-carrera">
+          <div class="card h-100 border-0 shadow-sm tarjeta-carrera">
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-tec-azul align-self-start mb-2">Ingeniería</span>
+              <h5 class="card-title fw-bold text-tec-azul">Ingeniería Industrial</h5>
+              <p class="card-text text-secondary small flex-grow-1">
+                Optimización de procesos productivos, cadena de suministro, logística, ergonomía y control de calidad.
+              </p>
+              <button type="button" class="btn btn-tec-azul btn-sm mt-2 align-self-start"
+                data-bs-toggle="modal" data-bs-target="#modalCarrera"
+                data-nombre="Ingeniería Industrial"
+                data-clave="IIND-2010-227"
+                data-duracion="9 Semestres"
+                data-perfil="Diseñar, mejorar e implementar sistemas integrados de producción y servicios orientados a la productividad y calidad.">
+                Ver Plan y Perfil
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Electromecánica -->
+        <div class="col-md-6 col-lg-4 item-carrera">
+          <div class="card h-100 border-0 shadow-sm tarjeta-carrera">
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-tec-azul align-self-start mb-2">Ingeniería</span>
+              <h5 class="card-title fw-bold text-tec-azul">Ingeniería Electromecánica</h5>
+              <p class="card-text text-secondary small flex-grow-1">
+                Instalación, operación y mantenimiento de sistemas eléctricos, mecánicos y de automatización industrial.
+              </p>
+              <button type="button" class="btn btn-tec-azul btn-sm mt-2 align-self-start"
+                data-bs-toggle="modal" data-bs-target="#modalCarrera"
+                data-nombre="Ingeniería Electromecánica"
+                data-clave="IEME-2010-210"
+                data-duracion="9 Semestres"
+                data-perfil="Proyectar, instalar, operar y mantener sistemas electromecánicos y de potencia bajo normatividad vigente.">
+                Ver Plan y Perfil
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. Electrónica -->
+        <div class="col-md-6 col-lg-4 item-carrera">
+          <div class="card h-100 border-0 shadow-sm tarjeta-carrera">
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-tec-azul align-self-start mb-2">Ingeniería</span>
+              <h5 class="card-title fw-bold text-tec-azul">Ingeniería Electrónica</h5>
+              <p class="card-text text-secondary small flex-grow-1">
+                Diseño de circuitos electrónicos, sistemas embebidos, instrumentación, robótica y control automático.
+              </p>
+              <button type="button" class="btn btn-tec-azul btn-sm mt-2 align-self-start"
+                data-bs-toggle="modal" data-bs-target="#modalCarrera"
+                data-nombre="Ingeniería Electrónica"
+                data-clave="IELC-2010-211"
+                data-duracion="9 Semestres"
+                data-perfil="Desarrollar y mantener dispositivos y sistemas electrónicos analógicos y digitales para automatización y telecomunicaciones.">
+                Ver Plan y Perfil
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. Civil -->
+        <div class="col-md-6 col-lg-4 item-carrera">
+          <div class="card h-100 border-0 shadow-sm tarjeta-carrera">
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-tec-azul align-self-start mb-2">Ingeniería</span>
+              <h5 class="card-title fw-bold text-tec-azul">Ingeniería Civil</h5>
+              <p class="card-text text-secondary small flex-grow-1">
+                Planeación, diseño, construcción y supervisión de obras de infraestructura, estructuras e hidráulica.
+              </p>
+              <button type="button" class="btn btn-tec-azul btn-sm mt-2 align-self-start"
+                data-bs-toggle="modal" data-bs-target="#modalCarrera"
+                data-nombre="Ingeniería Civil"
+                data-clave="ICIV-2010-208"
+                data-duracion="9 Semestres"
+                data-perfil="Desarrollar proyectos de infraestructura sustentable con criterios estructurales, geotécnicos e hidráulicos.">
+                Ver Plan y Perfil
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. Bioquímica -->
+        <div class="col-md-6 col-lg-4 item-carrera">
+          <div class="card h-100 border-0 shadow-sm tarjeta-carrera">
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-tec-azul align-self-start mb-2">Ingeniería</span>
+              <h5 class="card-title fw-bold text-tec-azul">Ingeniería Bioquímica</h5>
+              <p class="card-text text-secondary small flex-grow-1">
+                Procesos biológicos y químicos aplicados a la industria alimentaria, biotecnología e inocuidad.
+              </p>
+              <button type="button" class="btn btn-tec-azul btn-sm mt-2 align-self-start"
+                data-bs-toggle="modal" data-bs-target="#modalCarrera"
+                data-nombre="Ingeniería Bioquímica"
+                data-clave="IBQA-2010-207"
+                data-duracion="9 Semestres"
+                data-perfil="Diseñar, controlar y optimizar bioprocesos y productos alimentarios garantizando calidad e inocuidad.">
+                Ver Plan y Perfil
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8. Gestión Empresarial -->
+        <div class="col-md-6 col-lg-4 item-carrera">
+          <div class="card h-100 border-0 shadow-sm tarjeta-carrera">
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-secondary align-self-start mb-2">Económico-Administrativa</span>
+              <h5 class="card-title fw-bold text-tec-azul">Ingeniería en Gestión Empresarial</h5>
+              <p class="card-text text-secondary small flex-grow-1">
+                Dirección estratégica, finanzas, mercadotecnia e innovación para la competitividad de las empresas.
+              </p>
+              <button type="button" class="btn btn-tec-azul btn-sm mt-2 align-self-start"
+                data-bs-toggle="modal" data-bs-target="#modalCarrera"
+                data-nombre="Ingeniería en Gestión Empresarial"
+                data-clave="IGEM-2009-201"
+                data-duracion="9 Semestres"
+                data-perfil="Formular planes de negocio, gestionar capital humano y tomar decisiones estratégicas en entornos organizacionales.">
+                Ver Plan y Perfil
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 9. Contador Público -->
+        <div class="col-md-6 col-lg-4 item-carrera">
+          <div class="card h-100 border-0 shadow-sm tarjeta-carrera">
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-secondary align-self-start mb-2">Económico-Administrativa</span>
+              <h5 class="card-title fw-bold text-tec-azul">Contador Público</h5>
+              <p class="card-text text-secondary small flex-grow-1">
+                Contabilidad financiera, costos, auditoría, normatividad fiscal y planeación financiera.
+              </p>
+              <button type="button" class="btn btn-tec-azul btn-sm mt-2 align-self-start"
+                data-bs-toggle="modal" data-bs-target="#modalCarrera"
+                data-nombre="Contador Público"
+                data-clave="COPU-2010-205"
+                data-duracion="9 Semestres"
+                data-perfil="Generar, analizar y dictaminar información financiera y fiscal conforme a las normas vigentes.">
+                Ver Plan y Perfil
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 10. Administración -->
+        <div class="col-md-6 col-lg-4 item-carrera">
+          <div class="card h-100 border-0 shadow-sm tarjeta-carrera">
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-secondary align-self-start mb-2">Económico-Administrativa</span>
+              <h5 class="card-title fw-bold text-tec-azul">Licenciatura en Administración</h5>
+              <p class="card-text text-secondary small flex-grow-1">
+                Gestión del talento humano, recursos materiales, mercadotecnia y desarrollo organizacional.
+              </p>
+              <button type="button" class="btn btn-tec-azul btn-sm mt-2 align-self-start"
+                data-bs-toggle="modal" data-bs-target="#modalCarrera"
+                data-nombre="Licenciatura en Administración"
+                data-clave="LADM-2010-234"
+                data-duracion="9 Semestres"
+                data-perfil="Dirigir procesos administrativos, planeación estratégica y desarrollo organizacional con ética profesional.">
+                Ver Plan y Perfil
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL DE DETALLE DE CARRERA -->
+  <div class="modal fade" id="modalCarrera" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-tec-azul text-white">
+          <h5 class="modal-title fw-bold" id="modalNombreCarrera">Carrera</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <p class="mb-2"><strong>Clave de Plan:</strong> <span id="modalClaveCarrera" class="text-secondary"></span></p>
+          <p class="mb-2"><strong>Duración:</strong> <span id="modalDuracionCarrera" class="text-secondary"></span></p>
+          <p class="mb-1"><strong>Objetivo / Perfil:</strong></p>
+          <p id="modalPerfilCarrera" class="text-secondary small mb-0"></p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PIE DE PÁGINA (FOOTER) -->
+  <footer id="contacto" class="bg-dark text-white pt-4 pb-3 mt-auto">
+    <div class="container text-center text-md-start">
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <h5 class="fw-bold text-tec-dorado">Instituto Tecnológico de Tuxtepec</h5>
+          <p class="small text-muted mb-0">Av. Dr. Víctor Bravo Ahuja S/N, Tuxtepec, Oaxaca.</p>
+          <p class="small text-muted">Teléfono: (287) 875 1044</p>
+        </div>
+        <div class="col-md-6 text-md-end mb-3">
+          <p class="small text-muted mb-0">© 2026 TecNM - Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS de Bootstrap 5 -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Script para el buscador y el modal de Oferta Académica -->
+  <script>
+    const filtroInput = document.getElementById("filtroCarrera");
+    const itemsCarrera = document.querySelectorAll(".item-carrera");
+
+    filtroInput.addEventListener("input", function () {
+      const texto = this.value.toLowerCase().trim();
+      itemsCarrera.forEach(function (card) {
+        const contenido = card.textContent.toLowerCase();
+        card.style.display = contenido.includes(texto) ? "" : "none";
+      });
+    });
+
+    const modalCarrera = document.getElementById("modalCarrera");
+    modalCarrera.addEventListener("show.bs.modal", function (event) {
+      const boton = event.relatedTarget;
+      document.getElementById("modalNombreCarrera").textContent = boton.getAttribute("data-nombre");
+      document.getElementById("modalClaveCarrera").textContent = boton.getAttribute("data-clave");
+      document.getElementById("modalDuracionCarrera").textContent = boton.getAttribute("data-duracion");
+      document.getElementById("modalPerfilCarrera").textContent = boton.getAttribute("data-perfil");
+    });
+  </script>
+</body>
+</html>
